@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "codex-plugin-antigravity",
   "version": "1.0.6",
   "type": "module",
@@ -22,7 +22,7 @@
     "ai-agents"
   ],
   "scripts": {
-    "test": "node --test tests",
+    "test": "node --test tests/codex-companion.test.mjs",
     "setup": "node scripts/codex-companion.mjs setup"
   }
 }
