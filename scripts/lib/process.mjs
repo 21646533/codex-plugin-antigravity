@@ -27,7 +27,7 @@ function resolveNpmCmdShim(cmdFilePath) {
     for (const pattern of patterns) {
       const match = content.match(pattern);
       if (match?.[1]) {
-        const jsPath = path.resolve(cmdDir, match[1]);
+        const jsPath = path.resolve(cmdDir, match[1].replace(/\\/g, "/"));
         if (fs.existsSync(jsPath)) {
           return jsPath;
         }
