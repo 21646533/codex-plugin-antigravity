@@ -1,5 +1,6 @@
 # Codex Plugin for Google Antigravity (`codex-companion`)
 
+[![CI](https://github.com/21646533/codex-plugin-antigravity/actions/workflows/ci.yml/badge.svg)](https://github.com/21646533/codex-plugin-antigravity/actions/workflows/ci.yml)
 [![Node.js >= 18.18](https://img.shields.io/badge/Node.js-%3E%3D18.18-339933.svg)](https://nodejs.org/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 
@@ -37,7 +38,12 @@ Adapted from OpenAI's official [`openai/codex-plugin-cc`](https://github.com/ope
 
 ## Install
 
-### Option 1: One-Line Installer (Recommended)
+### Option 1: Antigravity CLI (`agy`) or One-Line Installer (Recommended)
+
+**Via Antigravity CLI (`agy`):**
+```bash
+agy plugin install https://github.com/21646533/codex-plugin-antigravity
+```
 
 **Windows (PowerShell):**
 ```powershell

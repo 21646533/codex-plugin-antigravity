@@ -1,5 +1,6 @@
 # Plugin Codex Companion cho Google Antigravity
 
+[![CI](https://github.com/21646533/codex-plugin-antigravity/actions/workflows/ci.yml/badge.svg)](https://github.com/21646533/codex-plugin-antigravity/actions/workflows/ci.yml)
 [![Node.js >= 18.18](https://img.shields.io/badge/Node.js-%3E%3D18.18-339933.svg)](https://nodejs.org/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 
@@ -37,7 +38,12 @@ Chuyển thể (port) và tối ưu từ plugin chính chủ [`openai/codex-plug
 
 ## Cài đặt
 
-### Cách 1: Cài nhanh bằng 1 dòng lệnh (Khuyên dùng)
+### Cách 1: Cài bằng Antigravity CLI (`agy`) hoặc 1 dòng lệnh (Khuyên dùng)
+
+**Qua Antigravity CLI (`agy`):**
+```bash
+agy plugin install https://github.com/21646533/codex-plugin-antigravity
+```
 
 **Windows (PowerShell):**
 ```powershell
