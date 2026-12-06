@@ -1,0 +1,21 @@
+{
+  "name": "codex-companion",
+  "displayName": "Codex Companion",
+  "version": "1.0.6",
+  "description": "Use your local OpenAI Codex CLI from Google Antigravity for read-only code reviews, adversarial design challenges, delegated debugging/implementation tasks, and background job tracking.",
+  "author": {
+    "name": "21646533 (adapted from OpenAI codex-plugin-cc)",
+    "url": "https://github.com/21646533/codex-plugin-antigravity"
+  },
+  "homepage": "https://github.com/21646533/codex-plugin-antigravity",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/21646533/codex-plugin-antigravity"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a Codex code review on my uncommitted changes",
+    "Run a Codex adversarial review challenging my current design and edge cases",
+    "Delegate investigating and fixing this failing test to Codex"
+  ]
+}
